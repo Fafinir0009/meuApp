@@ -1,20 +1,190 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+  <ion-toolbar class="bg-main">
+    <ion-title>FamaPet</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button>Entrar</ion-button>
+      <ion-button>Cadastrar-se</ion-button>
+    </ion-buttons>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <!-- HERO -->
+  <section class="hero-section bg-main">
+    <div class="hero-container">
+
+      <div class="hero-text">
+        <h2>TRAZEMOS SUA<br>MELHOR VERSÃO!</h2>
+        <h1>Fama Pet</h1>
+
+        <ion-button class="btn-custom">
+          Agende aqui
+        </ion-button>
+      </div>
+
+      <div class="hero-image">
+        <img src="/assets/img/cachorropata.svg" alt="Dog">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services-section ion-padding">
+
+    <h2 class="section-title">Serviços FamaPet</h2>
+
+    <p class="section-subtitle">
+      Uma rede de pet shops com foco no bem-estar do seu animal.
+    </p>
+
+    <ion-grid>
+      <ion-row>
+
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="service-card">
+            <ion-card-header>
+              <ion-card-title>Banho e Tosa</ion-card-title>
+            </ion-card-header>
+
+            <ion-card-content>
+              Cuidado completo para deixar seu pet limpo e saudável.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="service-card">
+            <ion-card-header>
+              <ion-card-title>Agendamentos</ion-card-title>
+            </ion-card-header>
+
+            <ion-card-content>
+              Marque serviços com praticidade e rapidez.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="service-card">
+            <ion-card-header>
+              <ion-card-title>Acessórios</ion-card-title>
+            </ion-card-header>
+
+            <ion-card-content>
+              Produtos selecionados para o conforto do seu pet.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="service-card">
+            <ion-card-header>
+              <ion-card-title>Táxi Dog</ion-card-title>
+            </ion-card-header>
+
+            <ion-card-content>
+              Transporte seguro e confortável.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="service-card">
+            <ion-card-header>
+              <ion-card-title>Banho de Orelha</ion-card-title>
+            </ion-card-header>
+
+            <ion-card-content>
+              Higiene especializada e prevenção de doenças.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="service-card">
+            <ion-card-header>
+              <ion-card-title>Roupas</ion-card-title>
+            </ion-card-header>
+
+            <ion-card-content>
+              Estilo e conforto para seu pet.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+      </ion-row>
+    </ion-grid>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact-section">
+
+    <div class="contact-container">
+
+      <div class="contact-image">
+        <img src="/assets/img/cachorro.svg" alt="Dog">
+      </div>
+
+      <div class="contact-text">
+        <h2>Está com Dúvidas?
+        </h2>
+        <h5>
+          Entre em contato com a gente para mais informações.
+        </h5>
+
+        <ion-button class="btn-custom">
+          Fale Conosco
+        </ion-button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer ion-padding">
+
+    <ion-grid>
+      <ion-row>
+
+        <ion-col size="12" sizeMd="3">
+          <h5>Institucional</h5>
+
+          <p>Sobre nós</p>
+          <p>Política de privacidade</p>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="3">
+          <h5>Atendimento</h5>
+
+          <p>Email: contato@famapet.com</p>
+          <p>Telefone: (11) 99999-9999</p>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="3">
+          <h5>Segurança</h5>
+
+          <p>Site seguro</p>
+        </ion-col>
+
+        <ion-col size="12" sizeMd="3">
+          <h5>Redes Sociais</h5>
+
+          <p>Facebook</p>
+          <p>Instagram</p>
+          <p>WhatsApp</p>
+        </ion-col>
+
+      </ion-row>
+    </ion-grid>
+
+    <p class="footer-copy">
+      © 2026 FamaPet. Todos os direitos reservados.
+    </p>
+
+  </footer>
+
 </ion-content>
